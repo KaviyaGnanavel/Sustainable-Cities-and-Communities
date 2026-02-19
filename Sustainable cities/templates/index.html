@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sustainable Cities & Communities - Civic Issue Reporting</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER SECTION ================= -->
+    <header>
+        <h1>🌍 Sustainable Cities & Communities</h1>
+        <h2>Civic Issue Reporting System</h2>
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#report">Report Issue</a> |
+            <a href="#track">Track Complaint</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- ================= HOME SECTION ================= -->
+    <section id="home">
+        <h2>Welcome to Our Platform</h2>
+        <p>
+            This platform supports Sustainable Development Goal 11 —
+            making cities inclusive, safe, resilient, and sustainable.
+        </p>
+        <p>
+            Citizens can report civic issues such as garbage overflow,
+            water leakage, and streetlight failures.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about">
+        <h2>About SDG 11</h2>
+        <p>
+            Sustainable Cities and Communities focuses on improving
+            urban infrastructure, sanitation, safety, and environmental sustainability.
+        </p>
+
+        <ul>
+            <li>Clean Streets</li>
+            <li>Efficient Waste Management</li>
+            <li>Safe Public Infrastructure</li>
+            <li>Accessible Public Services</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- ================= REPORT ISSUE SECTION ================= -->
+    <section id="report">
+        <h2>Report a Civic Issue</h2>
+
+        <form action="/submit" method="post">
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="issueType">Select Issue Type:</label><br>
+            <select id="issueType" name="issueType" required>
+                <option value="">--Select--</option>
+                <option value="garbage">Garbage Overflow</option>
+                <option value="water">Water Leakage</option>
+                <option value="streetlight">Streetlight Not Working</option>
+                <option value="road">Road Damage</option>
+            </select><br><br>
+
+            <label for="location">Location:</label><br>
+            <input type="text" id="location" name="location" required><br><br>
+
+            <label for="description">Issue Description:</label><br>
+            <textarea id="description" name="description" rows="5" required></textarea><br><br>
+
+            <label for="photo">Upload Image (Optional):</label><br>
+            <input type="file" id="photo" name="photo"><br><br>
+
+            <button type="submit">Submit Complaint</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ================= TRACK SECTION ================= -->
+    <section id="track">
+        <h2>Track Your Complaint</h2>
+
+        <form action="#" method="get">
+            <label for="complaintId">Enter Complaint ID:</label><br>
+            <input type="text" id="complaintId" name="complaintId" required><br><br>
+            <button type="submit">Check Status</button>
+        </form>
+
+        <h3>Status:</h3>
+        <p>Pending / In Progress / Resolved</p>
+    </section>
+
+    <hr>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@cityreport.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Working Hours: 9 AM – 6 PM</p>
+    </section>
+
+    <hr>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer>
+        <p>&copy; 2026 Sustainable Cities & Communities Project</p>
+        <p>Developed for SDG 11 Initiative</p>
+    </footer>
+
+</body>
+</html>

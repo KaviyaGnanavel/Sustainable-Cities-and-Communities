@@ -1,0 +1,185 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #faf7f2;
+    color: #1f1f1f;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: #c8b6ff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #1f1f1f;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: #4b3f72;
+    margin-bottom: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1f1f1f;
+    font-weight: 600;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #7b5cff;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+section h2 {
+    color: #7b5cff;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   LISTS
+========================= */
+
+ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+form {
+    margin-top: 15px;
+}
+
+label {
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #f5e6d3;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 1px solid #7b5cff;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+button[type="submit"] {
+    background-color: #7b5cff;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #5f46d6;
+}
+
+button[type="reset"] {
+    background-color: #1f1f1f;
+    color: #f5e6d3;
+}
+
+button[type="reset"]:hover {
+    background-color: #333;
+}
+
+/* =========================
+   TRACK STATUS
+========================= */
+
+#track p {
+    background: #f5e6d3;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #c8b6ff;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
